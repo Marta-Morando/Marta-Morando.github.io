@@ -298,6 +298,28 @@
             line-height: 1.35;
         }
 
+        .paper-title-link {
+            background-image: linear-gradient(currentColor, currentColor);
+            background-position: left bottom;
+            background-repeat: no-repeat;
+            background-size: 0% 1px;
+            padding-bottom: 2px;
+            -webkit-box-decoration-break: clone;
+            box-decoration-break: clone;
+            transition: background-size 0.22s ease;
+        }
+
+        .paper-title-link:hover,
+        .paper-title-link:focus-visible {
+            color: var(--link);
+            text-decoration: none;
+            background-size: 100% 1px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .paper-title-link { transition: none; }
+        }
+
         .entry-title {
             display: inline;
             overflow-wrap: normal;
@@ -913,7 +935,7 @@
                 <h2 class="section-title" id="job-market-paper">Job Market Paper</h2>
                 <article class="entry">
                     <div class="research-title">
-                        <a href="papers/jmp_morando.pdf" target="_blank" data-analytics-event="jmp_paper_click">Make or Buy the State? Consulting in the Public Sector</a>
+                        <a class="paper-title-link" href="papers/jmp_morando.pdf" target="_blank" data-analytics-event="jmp_paper_click">Make or Buy the State? Consulting in the Public Sector</a>
                     </div>
                     <div class="button-container no-coauthors">
                         <button class="abstract-button" type="button" aria-expanded="false" aria-controls="abstract-text-jmp" data-analytics-event="jmp_abstract_open" onclick="toggleAbstract('abstract-text-jmp', 'button-icon-jmp')">abstract <span id="button-icon-jmp" aria-hidden="true">+</span></button>
@@ -937,7 +959,7 @@
                 <h2 class="section-title" id="working-papers">Working Papers</h2>
                 <article class="entry">
                     <div class="research-title">
-                        <a href="papers/polarizedtech.pdf" target="_blank" data-analytics-event="polarizedtech_paper_click">Polarized Technologies</a>
+                        <a class="paper-title-link" href="papers/polarizedtech.pdf" target="_blank" data-analytics-event="polarizedtech_paper_click">Polarized Technologies</a>
                     </div>
                     <div class="button-container">
                         <button class="abstract-button" data-analytics-event="polarizedtech_abstract_open" onclick="toggleAbstract('abstract-text-1', 'button-icon-1')">abstract <span id="button-icon-1">+</span></button>
@@ -961,7 +983,7 @@
                 </article>
 
                 <article class="entry">
-                    <a class="entry-title" href="papers/wb_geography.pdf" target="_blank" data-analytics-event="geography_paper_click">The Geography of Development Programs</a>
+                    <a class="entry-title paper-title-link" href="papers/wb_geography.pdf" target="_blank" data-analytics-event="geography_paper_click">The Geography of Development Programs</a>
                     <div class="button-container">
                         <button class="abstract-button" type="button" data-analytics-event="geography_abstract_open" onclick="toggleAbstract('abstract-text-geography', 'button-icon-geography')">abstract <span id="button-icon-geography">+</span></button>
                         <a class="paper-button" href="papers/wb_geography.pdf" target="_blank" data-analytics-event="geography_paper_click">paper</a>
@@ -982,7 +1004,7 @@
                     </div>
                 </article>
                 <article class="entry">
-                    <p class="entry-title">The Cost of Identity: Theory and Evidence from the Energy Labour Market</p>
+                    <a class="entry-title paper-title-link" href="slides/slides_identity.pdf" target="_blank" rel="noopener" data-analytics-event="identity_slides_click">The Cost of Identity: Theory and Evidence from the Energy Labour Market</a>
                     <div class="button-container">
                         <button class="abstract-button" type="button" aria-expanded="false" aria-controls="abstract-text-2" onclick="toggleAbstract('abstract-text-2', 'button-icon-2')">abstract <span id="button-icon-2" aria-hidden="true">+</span></button>
                         <button class="paper-button" type="button" disabled>paper available upon request</button>
